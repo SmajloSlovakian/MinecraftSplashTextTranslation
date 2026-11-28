@@ -91,7 +91,7 @@
                         ]
                     },
                     {
-                        "title": "Creative Managers",
+                        "title": "Responsables créatifs",
                         "names": [
                             "Alex Macleod",
                             "Rasmus Eriksson",
@@ -99,15 +99,15 @@
                         ]
                     },
                     {
-                        "title": "Design Directors",
+                        "title": "Directeur du design",
                         "names": [
-                            "Antti Meriluoto",
+                            "Antto Meriluoto",
                             "Laura de Llorens Garcia",
                             "Orvar Halldorsson"
                         ]
                     },
                     {
-                        "title": "Design Managers",
+                        "title": "Responsables du design",
                         "names": [
                             "Art Usher",
                             "Jesper Staafjord",
@@ -115,7 +115,7 @@
                         ]
                     },
                     {
-                        "title": "Lead Game Designers",
+                        "title": "Chef des concepteurs de jeux",
                         "names": [
                             "Cory Scheviak",
                             "Daniel Jansson",
@@ -128,7 +128,7 @@
                         ]
                     },
                     {
-                        "title": "Game Designers",
+                        "title": "Designer de jeux",
                         "names": [
                             "Brandon Pearce",
                             "Christian Berg",
@@ -149,19 +149,19 @@
                         ]
                     },
                     {
-                        "title": "Narrative Director",
+                        "title": "Directeur Narratif",
                         "names": [
                             "Kevin Grace"
                         ]
                     },
                     {
-                        "title": "Narrative Director, Entertainment",
+                        "title": "Directeur Narratif, Divertissement",
                         "names": [
                             "Alex Wiltshire"
                         ]
                     },
                     {
-                        "title": "User Experience Design Directors",
+                        "title": "Directeurs du design de l'expérience utilisateur",
                         "names": [
                             "Anna Wendelin",
                             "Carlos Lidón"
