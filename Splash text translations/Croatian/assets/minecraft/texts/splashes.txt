@@ -27,8 +27,8 @@ Jeeej!
 Igraj sam!
 Kompatibilan s tipkovnicom!
 Poluge!
-Exploding creepers!
-That's no moon!
+Eksplodirajući creeperi!
+To nije mjesec!
 l33t!
 Stvori!
 Preživi!
@@ -309,7 +309,7 @@ pliz rt
 Želiš li se pridružiti mom serveru?
 Stavi malu ogradu oko toga!
 Baci deku preko toga!
-One day, somewhere in the future, my work will be quoted!
+Jedan dan, negdje u budućnosti, moj rad će biti citiran!
 Now with additional stuff!
 Extra things!
 Yay, puppies for everyone!
@@ -440,7 +440,7 @@ Made with lave!
 This sand is sus
 Remember to brush your... ...teeth
 Has working bookshelves!
-Sniff sniff...
+Šnjof šnjof...
 Place hanging sign here
 Joule is neat too!
 Music by Aaron Cherof!
